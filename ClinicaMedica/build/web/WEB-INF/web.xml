@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app version="6.1"
+         xmlns="https://jakarta.ee/xml/ns/jakartaee"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://jakarta.ee/xml/ns/jakartaee https://jakarta.ee/xml/ns/jakartaee/web-app_6_1.xsd">
+
+    <!-- Página de inicio -->
+    <welcome-file-list>
+        <welcome-file>index.html</welcome-file>
+    </welcome-file-list>
+
+    <servlet>
+        <servlet-name>LoginServlet</servlet-name>
+        <servlet-class>com.clinica.servlets.LoginServlet</servlet-class>
+    </servlet>
+    <servlet>
+        <servlet-name>RegistroServlet</servlet-name>
+        <servlet-class>com.clinica.servlets.RegistroServlet</servlet-class>
+    </servlet>
+    <servlet>
+        <servlet-name>CitaServlet</servlet-name>
+        <servlet-class>com.clinica.servlets.CitaServlet</servlet-class>
+    </servlet>
+    <servlet>
+        <servlet-name>HistorialServlet</servlet-name>
+        <servlet-class>com.clinica.servlets.HistorialServlet</servlet-class>
+    </servlet>
+    <servlet>
+        <servlet-name>NotificacionServlet</servlet-name>
+        <servlet-class>com.clinica.servlets.NotificacionServlet</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>LoginServlet</servlet-name>
+        <url-pattern>/LoginServlet</url-pattern>
+    </servlet-mapping>
+    <servlet-mapping>
+        <servlet-name>RegistroServlet</servlet-name>
+        <url-pattern>/RegistroServlet</url-pattern>
+    </servlet-mapping>
+    <servlet-mapping>
+        <servlet-name>CitaServlet</servlet-name>
+        <url-pattern>/CitaServlet</url-pattern>
+    </servlet-mapping>
+    <servlet-mapping>
+        <servlet-name>HistorialServlet</servlet-name>
+        <url-pattern>/HistorialServlet</url-pattern>
+    </servlet-mapping>
+    <servlet-mapping>
+        <servlet-name>NotificacionServlet</servlet-name>
+        <url-pattern>/NotificacionServlet</url-pattern>
+    </servlet-mapping>
+
+
+    <servlet>
+        <servlet-name>LogoutServlet</servlet-name>
+        <servlet-class>com.clinica.servlets.LogoutServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>LogoutServlet</servlet-name>
+        <url-pattern>/LogoutServlet</url-pattern>
+    </servlet-mapping>
+
+
+    <servlet>
+        <servlet-name>HorarioServlet</servlet-name>
+        <servlet-class>com.clinica.servlets.HorarioServlet</servlet-class>
+    </servlet>
+    <servlet>
+        <servlet-name>NotaMedicaServlet</servlet-name>
+        <servlet-class>com.clinica.servlets.NotaMedicaServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>HorarioServlet</servlet-name>
+        <url-pattern>/HorarioServlet</url-pattern>
+    </servlet-mapping>
+    <servlet-mapping>
+        <servlet-name>NotaMedicaServlet</servlet-name>
+        <url-pattern>/NotaMedicaServlet</url-pattern>
+    </servlet-mapping>
+
+</web-app>

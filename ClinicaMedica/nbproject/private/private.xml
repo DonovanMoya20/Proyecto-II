@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/C:/Users/moyac/Desktop/Universidad%20Castro%20Carazo/Cuatrimestre%203/Progra/Proyecto%20II/ClinicaMedica/web/index.html</file>
+            <file>file:/C:/Users/moyac/Desktop/Universidad%20Castro%20Carazo/Cuatrimestre%203/Progra/Proyecto%20II/ClinicaMedica/web/registro.jsp</file>
+            <file>file:/C:/Users/moyac/Desktop/Universidad%20Castro%20Carazo/Cuatrimestre%203/Progra/Proyecto%20II/ClinicaMedica/web/dashboard-paciente.jsp</file>
+            <file>file:/C:/Users/moyac/Desktop/Universidad%20Castro%20Carazo/Cuatrimestre%203/Progra/Proyecto%20II/ClinicaMedica/web/dashboard-medico.jsp</file>
+            <file>file:/C:/Users/moyac/Desktop/Universidad%20Castro%20Carazo/Cuatrimestre%203/Progra/Proyecto%20II/ClinicaMedica/web/agendar-cita.jsp</file>
+            <file>file:/C:/Users/moyac/Desktop/Universidad%20Castro%20Carazo/Cuatrimestre%203/Progra/Proyecto%20II/ClinicaMedica/web/mis-citas.jsp</file>
+            <file>file:/C:/Users/moyac/Desktop/Universidad%20Castro%20Carazo/Cuatrimestre%203/Progra/Proyecto%20II/ClinicaMedica/web/gestionar-citas.jsp</file>
+            <file>file:/C:/Users/moyac/Desktop/Universidad%20Castro%20Carazo/Cuatrimestre%203/Progra/Proyecto%20II/ClinicaMedica/web/historial.jsp</file>
+            <file>file:/C:/Users/moyac/Desktop/Universidad%20Castro%20Carazo/Cuatrimestre%203/Progra/Proyecto%20II/ClinicaMedica/web/notificaciones.jsp</file>
+            <file>file:/C:/Users/moyac/Desktop/Universidad%20Castro%20Carazo/Cuatrimestre%203/Progra/Proyecto%20II/ClinicaMedica/src/java/com/clinica/model/Conexion.java</file>
+            <file>file:/C:/Users/moyac/Desktop/Universidad%20Castro%20Carazo/Cuatrimestre%203/Progra/Proyecto%20II/ClinicaMedica/src/java/com/clinica/model/Usuario.java</file>
+            <file>file:/C:/Users/moyac/Desktop/Universidad%20Castro%20Carazo/Cuatrimestre%203/Progra/Proyecto%20II/ClinicaMedica/src/java/com/clinica/model/Cita.java</file>
+            <file>file:/C:/Users/moyac/Desktop/Universidad%20Castro%20Carazo/Cuatrimestre%203/Progra/Proyecto%20II/ClinicaMedica/src/java/com/clinica/model/Historial.java</file>
+            <file>file:/C:/Users/moyac/Desktop/Universidad%20Castro%20Carazo/Cuatrimestre%203/Progra/Proyecto%20II/ClinicaMedica/src/java/com/clinica/model/Notificacion.java</file>
+            <file>file:/C:/Users/moyac/Desktop/Universidad%20Castro%20Carazo/Cuatrimestre%203/Progra/Proyecto%20II/ClinicaMedica/src/java/com/clinica/dao/UsuarioDAO.java</file>
+            <file>file:/C:/Users/moyac/Desktop/Universidad%20Castro%20Carazo/Cuatrimestre%203/Progra/Proyecto%20II/ClinicaMedica/src/java/com/clinica/dao/CitaDAO.java</file>
+            <file>file:/C:/Users/moyac/Desktop/Universidad%20Castro%20Carazo/Cuatrimestre%203/Progra/Proyecto%20II/ClinicaMedica/src/java/com/clinica/dao/NotificacionDAO.java</file>
+            <file>file:/C:/Users/moyac/Desktop/Universidad%20Castro%20Carazo/Cuatrimestre%203/Progra/Proyecto%20II/ClinicaMedica/src/java/com/clinica/servlets/LoginServlet.java</file>
+            <file>file:/C:/Users/moyac/Desktop/Universidad%20Castro%20Carazo/Cuatrimestre%203/Progra/Proyecto%20II/ClinicaMedica/src/java/com/clinica/servlets/RegistroServlet.java</file>
+            <file>file:/C:/Users/moyac/Desktop/Universidad%20Castro%20Carazo/Cuatrimestre%203/Progra/Proyecto%20II/ClinicaMedica/src/java/com/clinica/servlets/CitaServlet.java</file>
+            <file>file:/C:/Users/moyac/Desktop/Universidad%20Castro%20Carazo/Cuatrimestre%203/Progra/Proyecto%20II/ClinicaMedica/src/java/com/clinica/servlets/HistorialServlet.java</file>
+            <file>file:/C:/Users/moyac/Desktop/Universidad%20Castro%20Carazo/Cuatrimestre%203/Progra/Proyecto%20II/ClinicaMedica/src/java/com/clinica/servlets/NotificacionServlet.java</file>
+            <file>file:/C:/Users/moyac/Desktop/Universidad%20Castro%20Carazo/Cuatrimestre%203/Progra/Proyecto%20II/ClinicaMedica/web/WEB-INF/web.xml</file>
+        </group>
+    </open-files>
+</project-private>
